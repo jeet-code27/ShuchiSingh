@@ -1,3 +1,7 @@
+# ShuchiSingh
+
+Website for **Shuchi Singh**: author, brand consultant and mental health coach. Built with Next.js, framer-motion and lenis.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
