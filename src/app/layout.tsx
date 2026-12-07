@@ -10,9 +10,15 @@ const bricolage = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  title: "Shuchi Singh | Author, Brand Consultant & Mental Health Coach",
+  metadataBase: new URL("https://shuchisingh.vercel.app"),
+  title: "Shuchi Singh | Author, Brand Strategist & Speaker",
   description:
-    "Bestselling author, brand & content strategist and MSc Psychology therapist. Books, brand consulting and therapy that start with the right story.",
+    "Shuchi Singh is a bestselling author, brand strategist and speaker with two decades in brand and marketing. Brand consultancy, 1:1 author mentorship, keynotes and workshops.",
+  openGraph: {
+    title: "Shuchi Singh | Author, Brand Strategist & Speaker",
+    description: "Brand consultancy, 1:1 author mentorship, keynotes and workshops from a bestselling author with two decades in brand and marketing.",
+    images: [{ url: "/people/shuchi-green.webp", width: 900, height: 1125, alt: "Shuchi Singh" }],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -8,26 +8,32 @@ import { FloatSticker } from "./Motion";
 const TABS = [
   {
     label: "For brands",
-    text: "Brand narrative, content systems and creative direction that make people actually listen, built on 20 years of marketing and storytelling.",
-    cta: { label: "Book a free call", href: "#contact" },
-    link: { label: "See services", href: "#services" },
+    text: "Brand strategy, positioning and creative direction backed by two decades of building brands and leading marketing teams.",
+    cta: { label: "Work with me", href: "#contact" },
+    link: { label: "See consulting", href: "#services" },
   },
   {
-    label: "For you",
-    text: "Safe, confidential therapy with an MSc in Psychology and lived experience. No jargon, no woo-woo, just clear goals we work on together.",
-    cta: { label: "Book a session", href: "#therapy" },
-    link: { label: "How it works", href: "#therapy" },
+    label: "For authors",
+    text: "One-on-one mentorship to help you take your book from an idea to a manuscript and navigate the world of publishing.",
+    cta: { label: "Work with me", href: "#contact" },
+    link: { label: "Author mentorship", href: "#mentorship" },
+  },
+  {
+    label: "For events",
+    text: "Keynotes, panel discussions and workshops on branding, creativity, writing, workplace burnout and the psychology of modern living.",
+    cta: { label: "Invite me to speak", href: "#contact" },
+    link: { label: "Speaking topics", href: "#speaking" },
   },
   {
     label: "For readers",
-    text: "Eight books of love, desire, body positivity and self-worth, plus a brand new one for everyone who is tired of being tired.",
+    text: "Fiction, non-fiction, poetry and everything in between. Stories about being human.",
     cta: { label: "Shop the books", href: "#books" },
     link: { label: "New release", href: "#new-release" },
   },
 ];
 
 const BACK = "Stories";
-const FRONT = "That heal.";
+const FRONT = "That matter.";
 
 export default function Hero() {
   const [tab, setTab] = useState(0);
@@ -42,7 +48,7 @@ export default function Hero() {
   return (
     <header className="hero" id="top" ref={ref}>
       <div className="hero__grid" />
-      <h1 className="sr-only">Shuchi Singh: stories that heal. Author, brand consultant and mental health coach.</h1>
+      <h1 className="sr-only">Shuchi Singh: stories that matter. Author, brand strategist and speaker.</h1>
 
       <motion.div className="hero__back" aria-hidden="true" style={{ y: backY }}>
         {BACK.split("").map((c, i) => (
@@ -65,7 +71,7 @@ export default function Hero() {
         animate={{ scaleY: 1, opacity: 1 }}
         transition={{ duration: 1.1, delay: 0.25, ease: [0.2, 0.9, 0.2, 1] }}
       >
-        <img src="/people/shuchi.webp" alt="Shuchi Singh, author and mental health coach" />
+        <img src="/people/shuchi.webp" alt="Shuchi Singh, author, brand strategist and speaker" />
       </motion.figure>
 
       <motion.div
@@ -118,7 +124,10 @@ export default function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.9 }}
       >
-        <span className="eyebrow">Author + brand consultant + coach</span>
+        <span className="eyebrow">Author + brand strategist + speaker</span>
+        <p className="hero__intro">
+          Two decades of building brands, writing books and understanding what makes people connect with a story.
+        </p>
         <div className="mode" role="tablist" aria-label="How can Shuchi help?">
           {TABS.map((x, i) => (
             <button

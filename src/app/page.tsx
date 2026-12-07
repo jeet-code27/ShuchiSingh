@@ -13,11 +13,11 @@ import {
   SERVICES,
   SOCIALS,
   STATS,
-  THERAPY_STEPS,
+  SPEAKING_TOPICS,
 } from "@/data/content";
 
-const RIBBON_A = ["Bestselling author", "Brand strategy", "1:1 therapy", "Ghostwriting", "Bluntly Yours podcast", "Author mentorship"];
-const RIBBON_B = ["Stories that heal", "Clarity for brands", "Calm for people", "Words that work"];
+const RIBBON_A = ["Brand strategy", "Author mentorship", "Public speaking"];
+const RIBBON_B = ["Books", "Human behaviour", "Creative leadership", "Storytelling"];
 
 function Ribbon({ words, tone }: { words: string[]; tone: "ink" | "lime" }) {
   const list = [...words, ...words, ...words, ...words];
@@ -67,8 +67,8 @@ export default function Home() {
           <div className="wrap meet__grid">
             <Reveal className="meet__photo" rotate={-3}>
               <div className="meet__back" />
-              <div className="meet__frame">
-                <img src="/people/shuchi.webp" alt="Shuchi Singh" loading="lazy" />
+              <div className="meet__frame meet__frame--photo">
+                <img src="/people/shuchi-colour.webp" alt="Shuchi Singh, author, brand strategist and speaker" loading="lazy" />
               </div>
               <div className="spin" aria-hidden="true">
                 <svg className="ring" viewBox="0 0 150 150">
@@ -76,14 +76,14 @@ export default function Home() {
                     <path id="circ2" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0" />
                   </defs>
                   <text fontSize="12" fontWeight="800" letterSpacing="1.6" fill="#17120f">
-                    <textPath href="#circ2">STORYTELLER ✦ AUTHOR ✦ COACH ✦</textPath>
+                    <textPath href="#circ2">STORYTELLER ✦ AUTHOR ✦ SPEAKER ✦</textPath>
                   </text>
                 </svg>
                 <span className="spin__core">✦</span>
               </div>
               <div className="arch__name">
                 <b>Shuchi Singh</b>
-                <span>Author, consultant & coach</span>
+                <span>Author, brand strategist & speaker</span>
               </div>
             </Reveal>
             <div className="meet__copy">
@@ -96,9 +96,12 @@ export default function Home() {
                   </Pop>
                 </h2>
                 <p className="lede">
-                  For as long as I can remember, I’ve been telling stories: sometimes for brands, sometimes for people, and
-                  often to make sense of my own life. Whether it’s business or life, clarity always begins with the right
-                  story.
+                  I’ve spent the last two decades telling stories, through books, brands, campaigns and conversations. Along
+                  the way, I’ve led marketing and creative teams, built content ecosystems for some of India’s leading
+                  brands, published across genres and studied the psychology behind what makes people think, feel and act.
+                </p>
+                <p className="lede" style={{ marginTop: 14 }}>
+                  Today, I bring these worlds together through brand consulting, author mentorship, writing and speaking.
                 </p>
               </Reveal>
               <div className="creds">
@@ -117,11 +120,174 @@ export default function Home() {
                 ))}
               </div>
               <Reveal delay={0.2} className="meet__ctas">
-                <Btn href="#contact">Schedule a call</Btn>
-                <a href="https://shuchisingh.in/about-us/" target="_blank" rel="noopener noreferrer" className="link-line">
-                  Read my full story <Arrow size={16} />
+                <Btn href="#contact">Work with me</Btn>
+                <a href="#speaking" className="link-line">
+                  Invite me to speak <Arrow size={16} />
                 </a>
               </Reveal>
+            </div>
+          </div>
+        </section>
+
+        {/* ---------- Sound familiar ---------- */}
+        <section className="sec fit">
+          <FitFlips
+            head={
+              <Reveal>
+                <span className="eyebrow">Sound familiar?</span>
+                <h2 className="h2">
+                  Busy brand. Big idea.{" "}
+                  <Pop delay={0.2}>
+                    <span className="hl hl--pink">Stuck story.</span>
+                  </Pop>
+                </h2>
+              </Reveal>
+            }
+          />
+        </section>
+
+        {/* ---------- Services ---------- */}
+        <section className="sec" id="services">
+          <div className="wrap">
+            <div className="sec__head">
+              <Reveal>
+                <span className="eyebrow">Work with me</span>
+                <h2 className="h2">
+                  Good stories. Clear strategy.{" "}
+                  <Pop delay={0.2}>
+                    <span className="hl">Real impact.</span>
+                  </Pop>
+                </h2>
+              </Reveal>
+              <Reveal delay={0.15} className="sec__aside">
+                <p className="lede">
+                  I work with businesses, leaders, aspiring authors and organisations that want to do something meaningful
+                  with their ideas.
+                </p>
+                <Btn href="#contact" variant="btn--cream">
+                  Let’s talk
+                </Btn>
+              </Reveal>
+            </div>
+            <div className="svcs">
+              {SERVICES.map((s, i) => (
+                <Reveal key={s.title} delay={i * 0.1} y={70}>
+                  <a href={s.href} id={s.id} className={`svc tone-${s.tone}`}>
+                    <div className="svc__top">
+                      <span>{s.num}</span>
+                      <span>{s.meta}</span>
+                    </div>
+                    <div className="svc__icon">
+                      <img src={s.icon} alt="" />
+                    </div>
+                    <h3>{s.title}</h3>
+                    <p>{s.text}</p>
+                    <div className="svc__foot">
+                      <div className="tags">
+                        {s.tags.map((t) => (
+                          <span key={t} className="tag">
+                            {t}
+                          </span>
+                        ))}
+                      </div>
+                      <span className="svc__go">
+                        <Arrow />
+                      </span>
+                    </div>
+                  </a>
+                </Reveal>
+              ))}
+            </div>
+            <div className="svcs__more">
+              <a href="#faq" className="link-line">
+                Not sure where to start? Read the quick FAQ <Arrow size={16} />
+              </a>
+            </div>
+          </div>
+        </section>
+
+        {/* ---------- Speaking & Workshops ---------- */}
+        <section className="sec coach" id="speaking">
+          <div className="wrap coach__grid">
+            <Reveal className="arch">
+              <div style={{ position: "relative" }}>
+                <div className="arch__frame arch__frame--photo">
+                  <img src="/people/shuchi-speaker.webp" alt="Shuchi Singh, speaker and brand strategist" loading="lazy" />
+                </div>
+                <div className="spin" aria-hidden="true">
+                  <svg className="ring" viewBox="0 0 150 150">
+                    <defs>
+                      <path id="circ" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0" />
+                    </defs>
+                    <text fontSize="12" fontWeight="800" letterSpacing="1.6" fill="#17120f">
+                      <textPath href="#circ">KEYNOTES ✦ PANELS ✦ WORKSHOPS ✦</textPath>
+                    </text>
+                  </svg>
+                  <span className="spin__core">
+                    <Arrow size={22} />
+                  </span>
+                </div>
+                <div className="arch__name">
+                  <b>Shuchi Singh</b>
+                  <span>Speaker, author & strategist</span>
+                </div>
+              </div>
+            </Reveal>
+
+            <div className="coach__copy">
+              <Reveal>
+                <span className="eyebrow">Speaking & Workshops</span>
+                <h2 className="h2">
+                  Conversations{" "}
+                  <Pop delay={0.2}>
+                    <span className="hl hl--blue">worth having.</span>
+                  </Pop>
+                </h2>
+                <p className="lede">
+                  I speak about the things I have spent much of my professional and personal life exploring: brands,
+                  creativity, writing, human behaviour and the complicated business of being human.
+                </p>
+              </Reveal>
+              <Reveal delay={0.1}>
+                <span className="eyebrow" style={{ marginBottom: 16 }}>Topics I speak on</span>
+                <Accordion items={SPEAKING_TOPICS} />
+              </Reveal>
+              <div className="plans">
+                <Reveal delay={0.05}>
+                  <div className="plan tone-cream" style={{ height: "100%" }}>
+                    <h4>Workshops & Masterclasses</h4>
+                    <small>Interactive sessions for teams</small>
+                    <div className="plan__big">
+                      Teams <small>workshops</small>
+                    </div>
+                    <ul>
+                      <li>Leadership teams</li>
+                      <li>Marketing professionals</li>
+                      <li>Aspiring writers</li>
+                    </ul>
+                    <Btn href="#contact" variant="btn--cream">
+                      Plan a workshop
+                    </Btn>
+                  </div>
+                </Reveal>
+                <Reveal delay={0.15}>
+                  <div className="plan plan--hot tone-hot" style={{ height: "100%" }}>
+                    <h4>Keynotes & Conversations</h4>
+                    <small>On stage, on panels, on air</small>
+                    <div className="plan__big">
+                      Keynotes <small>& panels</small>
+                    </div>
+                    <ul>
+                      <li>Corporate events & conferences</li>
+                      <li>Literary festivals</li>
+                      <li>Panels & podcasts</li>
+                    </ul>
+                    <Btn href="#contact" variant="btn--ink">
+                      Invite me to speak
+                    </Btn>
+                  </div>
+                </Reveal>
+              </div>
             </div>
           </div>
         </section>
@@ -174,91 +340,13 @@ export default function Home() {
                     <Btn href={NEW_BOOK.href} variant="btn--ink" external>
                       Buy now on Amazon
                     </Btn>
-                    <a href="#books" className="link-line">
-                      See all books <Arrow size={16} />
+                    <a href="#speaking" className="link-line">
+                      Bring this conversation to your workplace <Arrow size={16} />
                     </a>
                   </div>
                 </div>
               </div>
             </Reveal>
-          </div>
-        </section>
-
-        {/* ---------- Sound familiar ---------- */}
-        <section className="sec fit">
-          <FitFlips
-            head={
-              <Reveal>
-                <span className="eyebrow">Sound familiar?</span>
-                <h2 className="h2">
-                  Busy life.{" "}
-                  <Pop delay={0.2}>
-                    <span className="hl hl--pink">Quiet story.</span>
-                  </Pop>
-                </h2>
-              </Reveal>
-            }
-          />
-        </section>
-
-        {/* ---------- Services ---------- */}
-        <section className="sec" id="services">
-          <div className="wrap">
-            <div className="sec__head">
-              <Reveal>
-                <span className="eyebrow">Consulting, therapy & writing</span>
-                <h2 className="h2">
-                  Clarity always
-                  <br /> starts with the{" "}
-                  <Pop delay={0.2}>
-                    <span className="hl">right story.</span>
-                  </Pop>
-                </h2>
-              </Reveal>
-              <Reveal delay={0.15} className="sec__aside">
-                <p className="lede">
-                  20 years in marketing and content strategy, an MSc in Psychology and eight books later, I help brands find
-                  their voice and people find their way back to themselves.
-                </p>
-                <Btn href="#contact" variant="btn--cream">
-                  Request a portfolio
-                </Btn>
-              </Reveal>
-            </div>
-            <div className="svcs">
-              {SERVICES.map((s, i) => (
-                <Reveal key={s.title} delay={i * 0.1} y={70}>
-                  <a href={s.tone === "violet" ? "#therapy" : "#contact"} className={`svc tone-${s.tone}`}>
-                    <div className="svc__top">
-                      <span>{s.num}</span>
-                      <span>{s.meta}</span>
-                    </div>
-                    <div className="svc__icon">
-                      <img src={s.icon} alt="" />
-                    </div>
-                    <h3>{s.title}</h3>
-                    <p>{s.text}</p>
-                    <div className="svc__foot">
-                      <div className="tags">
-                        {s.tags.map((t) => (
-                          <span key={t} className="tag">
-                            {t}
-                          </span>
-                        ))}
-                      </div>
-                      <span className="svc__go">
-                        <Arrow />
-                      </span>
-                    </div>
-                  </a>
-                </Reveal>
-              ))}
-            </div>
-            <div className="svcs__more">
-              <a href="#faq" className="link-line">
-                Not sure where to start? Read the quick FAQ <Arrow size={16} />
-              </a>
-            </div>
           </div>
         </section>
 
@@ -269,16 +357,16 @@ export default function Home() {
               <Reveal>
                 <span className="eyebrow">The bookshelf</span>
                 <h2 className="h2">
-                  Stories that say the{" "}
+                  A life between{" "}
                   <Pop delay={0.2}>
-                    <span className="hl hl--flip">hard things.</span>
+                    <span className="hl hl--flip">the pages.</span>
                   </Pop>
                 </h2>
               </Reveal>
               <Reveal delay={0.15} className="sec__aside">
                 <p className="lede">
-                  Romantic comedies, body-positive fiction, women’s erotica and poetry on the raw edges of mental health.
-                  Readers say my books give words to feelings they’ve struggled to name.
+                  Romantic comedies, body-positive fiction, women’s fiction, short stories, poetry and non-fiction. Eight
+                  books across genres, each one a different way of being human.
                 </p>
               </Reveal>
             </div>
@@ -351,94 +439,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ---------- Therapy ---------- */}
-        <section className="sec coach" id="therapy">
-          <div className="wrap coach__grid">
-            <Reveal className="arch">
-              <div style={{ position: "relative" }}>
-                <div className="arch__frame">
-                  <img src="/people/shuchi.webp" alt="Shuchi Singh, therapist and coach" loading="lazy" />
-                </div>
-                <div className="spin" aria-hidden="true">
-                  <svg className="ring" viewBox="0 0 150 150">
-                    <defs>
-                      <path id="circ" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0" />
-                    </defs>
-                    <text fontSize="12" fontWeight="800" letterSpacing="1.6" fill="#17120f">
-                      <textPath href="#circ">SAFE ✦ CONFIDENTIAL ✦ KIND ✦ HONEST ✦</textPath>
-                    </text>
-                  </svg>
-                  <span className="spin__core">
-                    <Arrow size={22} />
-                  </span>
-                </div>
-                <div className="arch__name">
-                  <b>Shuchi Singh</b>
-                  <span>MSc Psychology, therapist & coach</span>
-                </div>
-              </div>
-            </Reveal>
-
-            <div className="coach__copy">
-              <Reveal>
-                <span className="eyebrow">Therapy & counselling, done with you</span>
-                <h2 className="h2">
-                  Feeling stuck?
-                  <br /> It’s your story.{" "}
-                  <Pop delay={0.2}>
-                    <span className="hl hl--blue">Let’s read it together.</span>
-                  </Pop>
-                </h2>
-                <p className="lede">
-                  If you’ve landed here, you’ve already taken a step most people avoid for far too long. I bring the science
-                  from my MSc in Psychology, and more than that, lived experience. Some days I’ll listen, other days I’ll push.
-                  Real change needs both.
-                </p>
-              </Reveal>
-              <Reveal delay={0.1}>
-                <Accordion items={THERAPY_STEPS} />
-              </Reveal>
-              <div className="plans">
-                <Reveal delay={0.05}>
-                  <div className="plan tone-cream" style={{ height: "100%" }}>
-                    <h4>Group workshops</h4>
-                    <small>For organisations, schools & communities</small>
-                    <div className="plan__big">
-                      Teams <small>workshops</small>
-                    </div>
-                    <ul>
-                      <li>Burnout & workplace stress</li>
-                      <li>Storytelling & clarity sessions</li>
-                      <li>Mental health awareness talks</li>
-                    </ul>
-                    <Btn href="#contact" variant="btn--cream">
-                      Plan a workshop
-                    </Btn>
-                  </div>
-                </Reveal>
-                <Reveal delay={0.15}>
-                  <div className="plan plan--hot tone-hot" style={{ height: "100%" }}>
-                    <span className="plan__flag">Most booked</span>
-                    <h4>1:1 therapy</h4>
-                    <small>Just you, me and your goals</small>
-                    <div className="plan__big">
-                      1:1 <small>online sessions</small>
-                    </div>
-                    <ul>
-                      <li>Evidence-based, practical sessions</li>
-                      <li>Clear goals, set together</li>
-                      <li>Safe, confidential & judgement-free</li>
-                    </ul>
-                    <Btn href="#contact" variant="btn--ink">
-                      Book a session
-                    </Btn>
-                  </div>
-                </Reveal>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* ---------- Reviews ---------- */}
         <section className="sec reviews">
           <ReviewsBlock
@@ -446,9 +446,9 @@ export default function Home() {
               <>
                 <span className="eyebrow">Kind words</span>
                 <h2 className="h2" style={{ marginTop: 22 }}>
-                  Readers who{" "}
+                  Words from{" "}
                   <Pop delay={0.2}>
-                    <span className="hl">felt seen.</span>
+                    <span className="hl">readers.</span>
                   </Pop>
                 </h2>
                 <div className="score">
@@ -459,7 +459,7 @@ export default function Home() {
                   </div>
                 </div>
                 <p className="lede" style={{ maxWidth: 380 }}>
-                  “Every story has the power to heal, connect, or create. The magic lies in how it’s told.”
+                  “Every story has the power to connect, move or create. The magic lies in how it’s told.”
                 </p>
               </>
             }
@@ -480,18 +480,18 @@ export default function Home() {
               </h2>
               <div className="unsure">
                 <div className="unsure__top">
-                  <img src="/people/shuchi.webp" alt="" />
+                  <img src="/people/shuchi-face.webp" alt="" />
                   <div>
                     <b>Still unsure?</b>
                     <span>Shuchi usually replies within a day</span>
                   </div>
                 </div>
                 <p>
-                  Consulting project, therapy session, brand collaboration, podcast invite, or just to say hello. I’m always
-                  happy to connect.
+                  A brand project, a book you want to write, a speaking invite, or just to say hello. I’m always happy to
+                  connect.
                 </p>
                 <Btn href="#contact" variant="btn--ink">
-                  Say hello
+                  Let’s talk
                 </Btn>
               </div>
             </Reveal>
@@ -510,22 +510,22 @@ export default function Home() {
             <FloatSticker src="/stickers/star.webp" style={{ right: "34%", top: 30, width: 96 }} delay={0.35} amp={8} />
             <FloatSticker src="/stickers/heart.webp" style={{ right: "2%", top: 230, width: 77 }} delay={0.5} amp={7} className="sticker--hide-m" />
             <span className="cta__status">
-              <span className="pulse" /> Open for consulting & therapy sessions
+              <span className="pulse" /> Open for consulting, mentorship & speaking
             </span>
             <Reveal>
               <h2 className="cta__title">
-                Let’s find
-                <br /> your <em>story.</em>
+                Let’s make something
+                <br /> worth <em>talking about.</em>
               </h2>
             </Reveal>
             <div className="cta__row">
               <p>
-                Whether you need clarity for your brand, your writing, or your own life, you’re in the right place. Tell me
-                where you are and where you want to be.
+                A brand that needs direction, a book you’ve been meaning to write, or a conversation you’d like to bring to
+                your audience? I’d love to hear what you have in mind.
               </p>
               <div className="cta__btns">
-                <Btn href="https://shuchisingh.in/contact/" variant="btn--ink" external>
-                  Schedule a call
+                <Btn href="mailto:shuchi.singh@gmail.com" variant="btn--ink" external>
+                  Let’s work together
                 </Btn>
                 <Btn href={NEW_BOOK.href} variant="btn--cream" external>
                   Get the new book
@@ -537,19 +537,18 @@ export default function Home() {
               <div>
                 <h5>Consulting</h5>
                 <ul>
-                  <li><a href="#services">Content strategy</a></li>
-                  <li><a href="#services">Creative leadership</a></li>
-                  <li><a href="#services">Ghostwriting</a></li>
-                  <li><a href="#services">Author mentorship</a></li>
+                  <li><a href="#services">Brand consultancy</a></li>
+                  <li><a href="#services">Content & creative strategy</a></li>
+                  <li><a href="#mentorship">1:1 Author mentorship</a></li>
                 </ul>
               </div>
               <div>
-                <h5>Therapy</h5>
+                <h5>Speaking & Workshops</h5>
                 <ul>
-                  <li><a href="#therapy">Individual therapy</a></li>
-                  <li><a href="#therapy">Burnout & stress</a></li>
-                  <li><a href="#therapy">Relationships</a></li>
-                  <li><a href="#therapy">Group workshops</a></li>
+                  <li><a href="#speaking">Keynotes & conversations</a></li>
+                  <li><a href="#speaking">Workshops & masterclasses</a></li>
+                  <li><a href="#speaking">Speaking topics</a></li>
+                  <li><a href="#new-release">Energy Saving Mode sessions</a></li>
                 </ul>
               </div>
               <div>
@@ -582,7 +581,7 @@ export default function Home() {
           </div>
           <div className="copy">
             <span>© 2026 Shuchi Singh. All rights reserved.</span>
-            <span>Author · Brand Consultant · Mental Health Coach</span>
+            <span>Author · Brand Strategist · Speaker</span>
           </div>
         </div>
       </footer>

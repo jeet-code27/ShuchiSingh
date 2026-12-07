@@ -30,7 +30,7 @@ export default function Nav() {
               </a>
             ))}
             <Btn href="#contact" variant="btn--sm">
-              Book a call
+              Let’s Talk
             </Btn>
           </div>
           <div className="nav__spacer" />
@@ -54,7 +54,7 @@ export default function Nav() {
               </a>
             ))}
             <div style={{ padding: "10px 6px 4px" }} onClick={() => setOpen(false)}>
-              <Btn href="#contact">Book a call</Btn>
+              <Btn href="#contact">Let’s Talk</Btn>
             </div>
           </motion.div>
         )}

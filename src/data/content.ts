@@ -1,5 +1,5 @@
-// Content sourced from shuchisingh.in. Reader avatars are placeholders from the Hollr
-// reference template until Shuchi's own photos are available.
+// Content sourced from shuchisingh.in and Shuchi's positioning review (Dec 2026):
+// author, brand strategist & speaker. Reader avatars are placeholders from the Hollr template.
 
 export const SOCIALS = [
   { label: "Instagram", short: "IG", href: "https://www.instagram.com/theshuchisingh/" },
@@ -11,9 +11,10 @@ export const SOCIALS = [
 
 export const NAV = [
   { label: "About", href: "#about" },
-  { label: "Books", href: "#books" },
   { label: "Consulting", href: "#services" },
-  { label: "Therapy", href: "#therapy" },
+  { label: "Author Mentorship", href: "#mentorship" },
+  { label: "Speaking", href: "#speaking" },
+  { label: "Books", href: "#books" },
   { label: "Media", href: "#press" },
 ];
 
@@ -143,74 +144,79 @@ export const MORE_BOOKS = [
 export const SERVICES = [
   {
     num: "01",
-    meta: "For brands",
-    title: "Content strategy",
+    meta: "For businesses",
+    title: "Brand Consultancy",
     icon: "/icons/strategy.svg",
-    text: "Brand narrative, positioning and content ecosystems across web, social, CRM and SEO that actually drive growth.",
-    tags: ["Positioning", "Playbooks", "Campaigns"],
+    text: "Strategic advisory for businesses looking to build, reposition or grow their brands.",
+    tags: ["Brand positioning", "Brand architecture", "Marketing strategy", "Communication"],
     tone: "pink",
+    href: "#contact",
   },
   {
     num: "02",
-    meta: "For teams",
-    title: "Creative leadership",
+    meta: "For marketing teams",
+    title: "Content & Creative Strategy",
     icon: "/icons/identity.svg",
-    text: "Creative direction, content ops and workshops that align marketing, design, product and leadership around one story.",
-    tags: ["Direction", "Content ops", "Training"],
+    text: "Building effective content ecosystems, integrated campaigns and creative capabilities.",
+    tags: ["Content audits", "Campaigns", "Creative direction", "Content operations"],
     tone: "lime",
+    href: "#contact",
   },
   {
     num: "03",
-    meta: "For leaders & authors",
-    title: "Writing & ghostwriting",
+    meta: "For aspiring authors",
+    title: "1:1 Author Mentorship",
     icon: "/icons/content.svg",
-    text: "Copy, ghostwritten books and thought leadership in your voice, plus 1:1 author mentorship and manuscript editing.",
-    tags: ["Ghostwriting", "Editing", "Mentorship"],
+    text: "Personalised guidance from someone who has navigated the writing and publishing industry firsthand.",
+    tags: ["Book development", "Manuscript guidance", "Publishing", "Author branding"],
     tone: "blue",
+    href: "#contact",
+    id: "mentorship",
   },
   {
     num: "04",
-    meta: "For people",
-    title: "Therapy & counselling",
+    meta: "For organisations",
+    title: "Speaking & Workshops",
     icon: "/icons/launch.svg",
-    text: "Safe, confidential, practical sessions for anxiety, burnout, relationships and self-worth. No jargon, no woo-woo.",
-    tags: ["1:1 therapy", "Burnout", "Workshops"],
+    text: "Keynotes, panel discussions and interactive sessions that bring together professional expertise and lived experience.",
+    tags: ["Branding", "Creativity", "Burnout", "Writing", "Human behaviour"],
     tone: "violet",
+    href: "#speaking",
   },
 ];
 
-export const THERAPY_STEPS = [
+export const SPEAKING_TOPICS = [
   {
-    chip: "Individual",
-    title: "Individual therapy",
-    text: "Evidence-based sessions for anxiety, depression, stress and adjustment issues.",
-    tags: ["Anxiety", "Stress", "Depression"],
+    chip: "Brands",
+    title: "Brands & Storytelling",
+    text: "Brand building, marketing and the psychology of consumers.",
+    tags: ["Brand building", "Marketing", "Consumer psychology"],
   },
   {
-    chip: "Work",
-    title: "Burnout & workplace stress",
-    text: "Focused interventions for professionals dealing with exhaustion, overload and lack of balance.",
-    tags: ["Exhaustion", "Overload", "Balance"],
+    chip: "Energy",
+    title: "Burnout & Beyond",
+    text: "Energy management, ambition and sustainable performance.",
+    tags: ["Energy", "Ambition", "Performance"],
   },
   {
-    chip: "Love",
-    title: "Relationship issues",
-    text: "Addressing unhealthy patterns, communication issues and conflict dynamics.",
-    tags: ["Patterns", "Communication", "Conflict"],
+    chip: "Future",
+    title: "Creativity & AI",
+    text: "Creative thinking and the changing nature of work.",
+    tags: ["Creative thinking", "Future of work"],
   },
   {
-    chip: "Self",
-    title: "Identity & self-esteem",
-    text: "Therapeutic work on self-worth, clarity and life transitions.",
-    tags: ["Self-worth", "Clarity", "Transitions"],
+    chip: "Books",
+    title: "Writing & Publishing",
+    text: "The business and craft of being an author.",
+    tags: ["Craft", "Publishing", "Author branding"],
   },
 ];
 
 export const STATS = [
-  { value: "20+", label: "years in brand, content and creative leadership", tone: "lime" },
-  { value: "8", label: "books across fiction, poetry and self-help", tone: "pink-pastel" },
-  { value: "MSc", label: "in Psychology and a practicing therapist", tone: "blue" },
-  { value: "1", label: "podcast: Bluntly Yours, on mental health & modern living", tone: "pink" },
+  { value: "20+", label: "years in brand, marketing and creative leadership", tone: "lime" },
+  { value: "8", label: "books across fiction, non-fiction and poetry", tone: "pink-pastel" },
+  { value: "3", label: "ways to work together: consulting, mentorship, speaking", tone: "blue" },
+  { value: "1", label: "podcast: Bluntly Yours, on modern living", tone: "pink" },
 ];
 
 export const REVIEWS = [
@@ -253,75 +259,79 @@ export const REVIEWS = [
 
 export const FAQS = [
   {
-    q: "Do you work with brands or with people?",
-    a: "Both. It might look like I do many things (consulting, writing, therapy, podcasting) but the work is the same: cutting through noise, finding clarity, and shaping stories that move things forward.",
+    q: "What kind of businesses do you consult with?",
+    a: "Businesses that want to build, reposition or grow their brand, from founder-led companies to large organisations and their marketing teams. If your brand is doing a lot but nothing seems to stick, we should talk.",
   },
   {
-    q: "What is therapy with you like?",
-    a: "Safe, confidential and without judgement. No magic formulas: we set clear goals and work through them together. Some days I’ll listen, other days I’ll push you to face what you might be avoiding.",
+    q: "Do you offer ongoing strategic advisory?",
+    a: "Yes. Alongside defined projects, I work with a small number of businesses on an ongoing advisory basis, as a strategic partner to founders, leadership and marketing teams.",
   },
   {
-    q: "Can you ghostwrite or edit my book?",
-    a: "Yes. I ghostwrite books, articles and thought leadership in your voice, and offer developmental and structural editing for fiction, non-fiction and business books, plus 1:1 author mentorship.",
+    q: "How does one-on-one author mentorship work?",
+    a: "We begin with where you are, an idea, a draft or a finished manuscript, and build a structured roadmap from there: book development, manuscript guidance, publishing and author branding, at a pace that suits you.",
   },
   {
-    q: "Where can I buy your books?",
-    a: "All my books are available on Amazon. My newest, Switch On Your Energy Saving Mode, is out now in paperback and ebook.",
+    q: "Can you help me navigate the traditional publishing process?",
+    a: "Yes. I’ve published across genres with leading publishing houses, so I can help you understand how the industry works, prepare your submission and think about how your book will reach readers.",
   },
   {
-    q: "Do you speak at events or podcasts?",
-    a: "I speak at literature festivals and platforms across India and host Bluntly Yours. For collaborations or podcast invites, just say hello.",
+    q: "What topics do you speak on?",
+    a: "Brands and storytelling, burnout and sustainable performance, creativity and AI, and writing and publishing. I speak at corporate events, conferences, literary festivals, panels and podcasts.",
+  },
+  {
+    q: "Do you conduct corporate workshops?",
+    a: "Yes. I run interactive workshops and masterclasses for leadership teams, marketing professionals and aspiring writers, including sessions built around Switch On Your Energy Saving Mode.",
   },
 ];
 
 export const FLIPS = [
   {
-    before: "“I’m exhausted all the time, and I still feel I’m not doing enough.”",
-    after: "You find out where your energy really goes, and stop running on empty.",
-    label: "Burnout & energy",
-    icon: "🔋",
-    tone: "lime",
-  },
-  {
-    before: "“Our brand says a lot, but nobody remembers any of it.”",
-    after: "One clear story, told with the same voice across every channel.",
-    label: "Brand narrative",
+    before: "“Our brand is doing everything, but nothing seems to be sticking.”",
+    after: "A distinctive positioning and a clear roadmap for your brand.",
+    label: "Brand consultancy",
     icon: "📣",
     tone: "pink",
   },
   {
+    before: "“We create a lot of content, but we’re not sure what it’s doing for the business.”",
+    after: "A cohesive content strategy that serves a business objective.",
+    label: "Content strategy",
+    icon: "📊",
+    tone: "lime",
+  },
+  {
     before: "“I have a book in me, but I don’t know where to start.”",
-    after: "A structured manuscript, shaped in your voice with 1:1 mentorship.",
+    after: "A structured roadmap from concept to manuscript and publishing.",
     label: "Author mentorship",
     icon: "✍️",
     tone: "blue",
   },
   {
-    before: "“Everyone around me seems fine. Why can’t I be?”",
-    after: "A safe, judgement-free space and clear goals, at your own pace.",
-    label: "Therapy",
-    icon: "🫶",
+    before: "“My team is constantly busy, but everyone’s running on empty.”",
+    after: "A better understanding of how energy, creativity and performance are connected.",
+    label: "Workshops",
+    icon: "🔋",
     tone: "hot",
   },
 ];
 
 export const CREDENTIALS = [
   {
-    title: "20+ years in brand & content",
-    text: "Built playbooks, scaled content teams and led creative for organisations across India.",
+    title: "20+ years in brand & marketing",
+    text: "Brand strategy and creative leadership across organisations including Medanta, Apollo 24|7 and MakeMyTrip.",
     tone: "lime",
     icon: "/icons/strategy.svg",
   },
   {
-    title: "MSc Psychology, practicing therapist",
-    text: "A decade of mental health advocacy, and therapy that is safe, confidential and practical.",
+    title: "Bestselling author",
+    text: "Published with leading publishing houses including Penguin, Rupa and Simon & Schuster, across fiction, non-fiction and poetry.",
     tone: "pink",
-    icon: "/icons/launch.svg",
+    icon: "/icons/content.svg",
   },
   {
-    title: "Bestselling author & podcast host",
-    text: "Eight books, featured in Femina, Cosmopolitan & HT, and host of Bluntly Yours.",
+    title: "Speaker & psychology postgraduate",
+    text: "Conversations at the intersection of business, creativity, human behaviour and modern living.",
     tone: "blue",
-    icon: "/icons/content.svg",
+    icon: "/icons/launch.svg",
   },
 ];
