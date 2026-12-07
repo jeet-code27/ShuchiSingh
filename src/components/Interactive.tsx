@@ -148,7 +148,7 @@ export function FitFlips({ head }: { head: React.ReactNode }) {
         {head}
         <div className="sec__aside">
           <p className="lede">
-            These are the things I hear most often, from founders and from friends. Flip the switch to see where we can
+            These are the things I hear most often, from founders, marketing teams, aspiring authors and event organisers. Flip the switch to see where we can
             get to, together.
           </p>
           <div className="mode" role="tablist" aria-label="Show before or after">
