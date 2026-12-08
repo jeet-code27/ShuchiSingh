@@ -65,13 +65,13 @@ export default function Hero() {
       </motion.div>
 
       <motion.figure
-        className="hero__window"
+        className="hero__window hero__window--photo"
         style={{ y: winY, transformOrigin: "50% 100%" }}
         initial={{ scaleY: 0.4, opacity: 0 }}
         animate={{ scaleY: 1, opacity: 1 }}
         transition={{ duration: 1.1, delay: 0.25, ease: [0.2, 0.9, 0.2, 1] }}
       >
-        <img src="/people/shuchi-hero.webp" alt="Shuchi Singh, author, brand strategist and speaker" />
+        <img src="/people/shuchi-speaker.webp" alt="Shuchi Singh, author, brand strategist and speaker" />
       </motion.figure>
 
       <motion.div

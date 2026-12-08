@@ -212,7 +212,7 @@ export default function Home() {
             <Reveal className="arch">
               <div style={{ position: "relative" }}>
                 <div className="arch__frame arch__frame--photo">
-                  <img src="/people/shuchi-speaker.webp" alt="Shuchi Singh, speaker and brand strategist" loading="lazy" />
+                  <img src="/people/shuchi-green.webp" alt="Shuchi Singh, speaker and brand strategist" loading="lazy" />
                 </div>
                 <div className="spin" aria-hidden="true">
                   <svg className="ring" viewBox="0 0 150 150">
