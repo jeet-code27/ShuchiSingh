@@ -156,8 +156,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 }
 .hero__window img {
   position: absolute; z-index: 1; left: 50%; bottom: 0; translate: -50% 0; height: 88%; width: auto; max-width: none;
-  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
-  mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 86%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 86%, transparent 100%);
 }
 .hero__window::after { z-index: 2; }
 .hero__front {
